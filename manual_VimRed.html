@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual Vim Futurista Neon Vermelho</title>
+<style>
+    /* Reset básico */
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Courier New', monospace; }
+    body {
+        background-color: #000000;
+        color: #f93857;
+        line-height: 1.6;
+        padding: 20px;
+    }
+    h1, h2, h3 {
+        color: #ff0037;
+        margin-bottom: 10px;
+    }
+    h1 { border-bottom: 2px solid #ff0037; padding-bottom: 10px; font-size: 2em; }
+    h2 { font-size: 1.6em; margin-top: 20px; }
+    h3 { font-size: 1.3em; margin-top: 15px; }
+    p { margin-bottom: 10px; }
+    ul { margin-left: 20px; margin-bottom: 10px; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+    th, td { border: 1px solid #ff0037; padding: 8px; text-align: left; }
+    th { background-color: #1a0007; }
+    td { background-color: #0c0003; }
+    code, pre {
+        background-color: #1a0007;
+        color: #ff5577;
+        padding: 2px 5px;
+        border-radius: 4px;
+        font-size: 0.95em;
+    }
+    pre { padding: 10px; overflow-x: auto; }
+    a { color: #ff5577; text-decoration: none; }
+    a:hover { color: #ff1f3a; text-decoration: underline; }
+    .section { margin-bottom: 25px; }
+    .creator { text-align: center; margin-top: 30px; color: #ff1f3a; font-weight: bold; }
+    /* Neon glow effect */
+    h1, h2, h3, th, code { text-shadow: 0 0 5px #ff0037, 0 0 10px #ff0037; }
+    body { text-shadow: 0 0 2px #f93857; }
+</style>
+</head>
+<body>
+<h1>MANUAL COMPLETO — VIM FUTURISTA NEON VERMELHO</h1>
+<p><strong>by Alexsander/Mx404error</strong></p>
+
+<div class="section">
+<h2>1. O QUE É VIM (explicação simples)</h2>
+<p>O Vim é um editor de texto super rápido usado por programadores, hackers e admins Linux.</p>
+<p>Ele tem 3 modos principais:</p>
+<table>
+<tr><th>Modo</th><th>Função</th></tr>
+<tr><td><strong>Normal</strong></td><td>navegar, copiar, apagar</td></tr>
+<tr><td><strong>Insert</strong></td><td>escrever</td></tr>
+<tr><td><strong>Visual</strong></td><td>selecionar texto</td></tr>
+</table>
+<p>Você entra no modo <em>Insert</em> apertando:</p>
+<pre>i</pre>
+<p>Volta para modo Normal apertando:</p>
+<pre>ESC</pre>
+<p>Salvar:</p>
+<pre>:w</pre>
+<p>Sair:</p>
+<pre>:q</pre>
+<p>Salvar + sair:</p>
+<pre>:wq</pre>
+</div>
+
+<div class="section">
+<h2>2. SEU TEMA CYBERPUNK NEON VERMELHO</h2>
+<p>Tema <strong>Embark</strong> + personalização manual de cores neon vermelho.</p>
+<ul>
+<li>Fundo preto real</li>
+<li>Textos com cores vermelho neon vibrantes</li>
+<li>Comentário em vermelho escuro</li>
+<li>Número de linhas em vermelho pálido</li>
+<li>Cursor destacado</li>
+<li>Statusline neon</li>
+<li>Árvores de diretórios neon</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>3. SEUS PLUGINS — O QUE ELES FAZEM</h2>
+
+<h3>3.1 embark-theme</h3>
+<p>Seu tema neon futurista.</p>
+
+<h3>3.2 lightline.vim</h3>
+<p>Barra inferior do Vim que mostra:</p>
+<ul>
+<li>Modo atual (NORMAL / INSERT)</li>
+<li>Nome do arquivo</li>
+<li>Se tem alterações</li>
+<li>Linha e coluna</li>
+</ul>
+
+<h3>3.3 vim-polyglot</h3>
+<p>Melhora a syntax highlight de quase TODAS as linguagens.</p>
+<ul>
+<li>Cores melhores</li>
+<li>Suporte a mais linguagens</li>
+<li>Melhor detecção de indentação</li>
+</ul>
+
+<h3>3.4 NERDTree</h3>
+<p>Explorador de arquivos estilo VSCode. Abrir com:</p>
+<pre>Ctrl + n</pre>
+<p>Ações dentro do NERDTree:</p>
+<table>
+<tr><th>Ação</th><th>Comando</th></tr>
+<tr><td>Abrir arquivo</td><td>Enter</td></tr>
+<tr><td>Criar arquivo</td><td>m → a</td></tr>
+<tr><td>Criar pasta</td><td>m → A</td></tr>
+<tr><td>Excluir</td><td>m → d</td></tr>
+<tr><td>Renomear</td><td>m → m</td></tr>
+<tr><td>Atualizar</td><td>r</td></tr>
+<tr><td>Fechar NERDTree</td><td>Ctrl + n</td></tr>
+</table>
+
+<h3>3.5 coc.nvim</h3>
+<p>Sistema de autocomplete profissional.</p>
+<p>Instalar linguagens:</p>
+<pre>
+:CocInstall coc-python
+:CocInstall coc-clangd
+:CocInstall coc-html
+:CocInstall coc-json
+</pre>
+
+<h3>3.6 vim-devicons</h3>
+<p>Ícones futuristas para arquivos e NERDTree.</p>
+
+<h3>3.7 FZF + fzf.vim</h3>
+<p>Busca arquivos:</p>
+<pre>:Files</pre>
+<p>Buscar texto:</p>
+<pre>:Rg palavra</pre>
+
+<h3>3.8 vim-surround</h3>
+<p>Manipula parênteses e aspas rapidamente:</p>
+<table>
+<tr><th>Ação</th><th>Comando</th></tr>
+<tr><td>Adicionar aspas ao redor</td><td>ysiw"</td></tr>
+<tr><td>Trocar parênteses por colchetes</td><td>cs([</td></tr>
+<tr><td>Remover aspas</td><td>ds"</td></tr>
+</table>
+
+<h3>3.9 indentLine</h3>
+<p>Mostra linhas de indentação neon vermelho.</p>
+
+<h3>3.10 gitgutter</h3>
+<p>Ícones de alteração Git:</p>
+<ul>
+<li>+ → linha adicionada</li>
+<li>~ → linha modificada</li>
+<li>_ → linha removida</li>
+</ul>
+
+<h3>3.11 nvim-treesitter</h3>
+<p>Syntax highlight moderno. Instalar:</p>
+<pre>:TSInstall c python bash javascript html css</pre>
+</div>
+
+<div class="section">
+<h2>4. COMO USAR O VIM</h2>
+<p>Entrar no modo digitação:</p><pre>i</pre>
+<p>Sair do modo digitação:</p><pre>ESC</pre>
+<p>Salvar:</p><pre>:w</pre>
+<p>Salvar com atalho: Ctrl + s</p>
+<p>Sair:</p><pre>:q</pre>
+<p>Forçar sair sem salvar:</p><pre>:q!</pre>
+<p>Salvar e sair: <pre>:wq</pre> ou Ctrl + x</p>
+</div>
+
+<div class="section">
+<h2>5. NAVEGAÇÃO</h2>
+<table>
+<tr><th>Ação</th><th>Comando</th></tr>
+<tr><td>Cima/baixo</td><td>j / k</td></tr>
+<tr><td>Esquerda/direita</td><td>h / l</td></tr>
+<tr><td>Palavra seguinte</td><td>w</td></tr>
+<tr><td>Palavra anterior</td><td>b</td></tr>
+<tr><td>Início da linha</td><td>0</td></tr>
+<tr><td>Fim da linha</td><td>$</td></tr>
+<tr><td>Início do arquivo</td><td>gg</td></tr>
+<tr><td>Fim do arquivo</td><td>G</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>6. COPIAR, RECORTAR E COLAR</h2>
+<table>
+<tr><th>Ação</th><th>Comando</th></tr>
+<tr><td>Copiar linha</td><td>yy</td></tr>
+<tr><td>Recortar linha</td><td>dd</td></tr>
+<tr><td>Colar</td><td>p</td></tr>
+<tr><td>Copiar seleção</td><td>y</td></tr>
+<tr><td>Recortar seleção</td><td>d</td></tr>
+<tr><td>Selecionar texto</td><td>v</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>7. USANDO O NERDTree</h2>
+<p>Abrir: Ctrl + n</p>
+<p>Navegar: ↑ ↓ | Abrir: Enter</p>
+<p>Criar arquivo: m → a</p>
+<p>Criar pasta: m → A</p>
+<p>Apagar: m → d</p>
+<p>Renomear: m → m</p>
+</div>
+
+<div class="section">
+<h2>8. BUSCAR ARQUIVOS — FZF</h2>
+<pre>:Files</pre>
+<pre>:Rg palavra</pre>
+</div>
+
+<div class="section">
+<h2>9. AUTOCOMPLETE CoC</h2>
+<ul>
+<li>Aperte TAB para completar</li>
+<li>Enter confirma</li>
+<li>Instalar linguagens conforme necessidade (Python, C, HTML, JSON)</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>10. SYNTAX FUTURISTA — TREE-SITTER</h2>
+<pre>:TSInstall c python bash javascript html css</pre>
+<pre>:TSModuleInfo</pre>
+</div>
+
+<div class="section">
+<h2>11. GIT NO VIM</h2>
+<table>
+<tr><th>Símbolo</th><th>Significado</th></tr>
+<tr><td>+</td><td>Linha adicionada</td></tr>
+<tr><td>~</td><td>Linha modificada</td></tr>
+<tr><td>_</td><td>Linha removida</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>12. ATALHOS GERAIS</h2>
+<table>
+<tr><th>Função</th><th>Atalho</th></tr>
+<tr><td>Salvar</td><td>Ctrl + s</td></tr>
+<tr><td>Fechar</td><td>Ctrl + q</td></tr>
+<tr><td>Salvar + fechar</td><td>Ctrl + x</td></tr>
+<tr><td>Buscar</td><td>Ctrl + f</td></tr>
+<tr><td>Próxima aba</td><td>Ctrl + →</td></tr>
+<tr><td>Aba anterior</td><td>Ctrl + ←</td></tr>
+<tr><td>Abrir NERDTree</td><td>Ctrl + n</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>13. COMO CORRIGIR ERROS</h2>
+<p><strong>Erro “colorscheme not found”:</strong> <pre>:PlugInstall</pre></p>
+<p><strong>Erro em plugin faltando:</strong> <pre>:PlugClean<br>:PlugInstall</pre></p>
+<p><strong>Ícones não aparecem:</strong> Instale fonte NerdFont <pre>sudo pacman -S nerd-fonts</pre></p>
+</div>
+
+<div class="creator">
+Criador: Alexsander/Mx404error
+</div>
+
+</body>
+</html>
+
