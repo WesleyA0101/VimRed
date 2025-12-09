@@ -1,4 +1,4 @@
-![Vim Screenshot](https://upload.wikimedia.org/wikipedia/commons/5/55/Vim-%28logiciel%29-console.png)  
+![logo_vimred](logo_VimRed/VimRed.png)   
 
 > **Criador:** Alexsander/Mx404error 
 ```mar
