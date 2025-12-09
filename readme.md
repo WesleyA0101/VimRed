@@ -1,7 +1,7 @@
 ![logo_vimred](logo_VimRed/VimRed.png)   
 
 > **Criador:** Alexsander/Mx404error 
-```mar
+
 ## 🔹 Instalação do VimRed
 
 1. Clone o repositório:
